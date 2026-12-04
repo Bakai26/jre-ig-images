@@ -2,5 +2,6 @@
   {"date": "2026-12-03", "slot": "test", "type": "JRE 破題", "topic": "電子道路收費（中文政策題）", "image": "posts/2026-12-03-test.jpg", "media_id": "17895146151457641"},
   {"date": "2026-12-03", "slot": "1216", "type": "JRE 練習題", "topic": "能力傾向數字推理：連續百分比變化（+25% 再 −20%）", "image": "posts/2026-12-03-1216.jpg", "media_id": "18119019068139918"},
   {"date": "2026-12-03", "slot": "1916", "type": "JRE 練習題", "topic": "能力傾向演繹推理：「所有…都要交報告」逆否命題（正確／錯誤／無法判斷）", "image": "posts/2026-12-03-1916.jpg", "media_id": "18139204126739904", "status": "hidden by Henry: aptitude test is CRE content, not JRE"},
-  {"date": "2026-12-03", "slot": "1916", "type": "JRE 貼士（repost）", "topic": "JRE 中文政策題 4 個失分位（有立場冇理據、漏持份者、建議空泛、頭尾唔一致）", "image": "posts/2026-12-03-2342.jpg", "media_id": "18121856636103499"}
+  {"date": "2026-12-03", "slot": "1916", "type": "JRE 貼士（repost）", "topic": "JRE 中文政策題 4 個失分位（有立場冇理據、漏持份者、建議空泛、頭尾唔一致）", "image": "posts/2026-12-03-2342.jpg", "media_id": "18121856636103499"},
+  {"date": "2026-12-04", "slot": "1216", "exam": "JRE", "type": "JRE 貼士", "topic": "JRE 英文卷 essay 4 句句式（立場+條件、讓步再轉、點名持份者、可行建議）— 練習題：sugary drinks tax", "image": "posts/2026-12-04-1216.jpg", "media_id": "18112786481365618"}
 ]
