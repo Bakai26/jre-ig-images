@@ -214,6 +214,15 @@
   },
   {
     "date": "2026-12-14",
+    "slot": "1216",
+    "exam": "CRE",
+    "type": "CRE 練習題",
+    "topic": "中文運用詞語辨析：截至 vs 截止（①截至十一月底 ②報名於下月十日截止 → 答案 B）；auto-post failed, manually reposted 2026-12-15 00:2x HKT",
+    "image": "posts/2026-12-14-1216.jpg",
+    "media_id": "17969049150238380"
+  },
+  {
+    "date": "2026-12-14",
     "slot": "1916",
     "exam": "JRE",
     "type": "JRE 破題",
