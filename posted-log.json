@@ -240,7 +240,44 @@
     "media_id": "17927556699222616",
     "threads_id": "18103976207542181"
   },
-  {"date": "2026-12-16", "slot": "2016", "exam": "CRE", "type": "CRE 練習題", "topic": "Use of English sentence completion：dangling modifier 懸垂修飾語（After reviewing the report, ___ → 答案 D the officer found several errors；A errors 做主語／B there／C it 都搵唔到邊個做 review）", "image": "posts/2026-12-16-2016.jpg", "media_id": "17921347035489110", "threads_id": "18138369637778480"},
-  {"date": "2026-12-17", "slot": "2016", "exam": "CRE", "type": "CRE 練習題", "topic": "能力傾向測試數據充分題 Data Sufficiency：今年查詢數目（(1) 比去年多 20%；(2) 比去年多 50 宗 → 答案 C 兩項合埋先夠，去年 250、今年 300；陷阱：見冇總數就揀 E）", "image": "posts/2026-12-17-2016.jpg", "media_id": "18107650973389564", "threads_id": "18137367898805580"},
-  {"date": "2026-12-18", "slot": "2016", "exam": "CRE", "type": "CRE 貼士＋推廣", "topic": "Use of English 閱讀理解 3 種常見錯項（講到太盡 some→all、未知當已知 unclear→will、無中生有 costly；原文：Some staff have welcomed the scheme…）＋計劃 A／B", "image": "posts/2026-12-18-2016.jpg", "media_id": "18103591112557553", "threads_id": "18131704285903747"}
+  {
+    "date": "2026-12-16",
+    "slot": "2016",
+    "exam": "CRE",
+    "type": "CRE 練習題",
+    "topic": "Use of English sentence completion：dangling modifier 懸垂修飾語（After reviewing the report, ___ → 答案 D the officer found several errors；A errors 做主語／B there／C it 都搵唔到邊個做 review）",
+    "image": "posts/2026-12-16-2016.jpg",
+    "media_id": "17921347035489110",
+    "threads_id": "18138369637778480"
+  },
+  {
+    "date": "2026-12-17",
+    "slot": "2016",
+    "exam": "CRE",
+    "type": "CRE 練習題",
+    "topic": "能力傾向測試數據充分題 Data Sufficiency：今年查詢數目（(1) 比去年多 20%；(2) 比去年多 50 宗 → 答案 C 兩項合埋先夠，去年 250、今年 300；陷阱：見冇總數就揀 E）",
+    "image": "posts/2026-12-17-2016.jpg",
+    "media_id": "18107650973389564",
+    "threads_id": "18137367898805580"
+  },
+  {
+    "date": "2026-12-18",
+    "slot": "2016",
+    "exam": "CRE",
+    "type": "CRE 貼士＋推廣",
+    "topic": "Use of English 閱讀理解 3 種常見錯項（講到太盡 some→all、未知當已知 unclear→will、無中生有 costly；原文：Some staff have welcomed the scheme…）＋計劃 A／B",
+    "image": "posts/2026-12-18-2016.jpg",
+    "media_id": "18103591112557553",
+    "threads_id": "18131704285903747"
+  },
+  {
+    "date": "2026-12-19",
+    "slot": "2016",
+    "exam": "CRE",
+    "type": "CRE 練習題",
+    "topic": "中文運用句子排序：網上預約系統 5 句（因此／不過／有見及此 → 答案 B ③①⑤②④；陷阱：A 系統未出場就講不熟悉操作、C 因此做開頭、D 有見及此接咗成效）",
+    "image": "posts/2026-12-19-2016.jpg",
+    "media_id": "18109363079200528",
+    "threads_id": "18394228312230991"
+  }
 ]
