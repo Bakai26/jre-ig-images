@@ -1,333 +1,343 @@
 [
- {
-  "date": "2026-12-03",
-  "slot": "test",
-  "type": "JRE 破題",
-  "topic": "電子道路收費（中文政策題）",
-  "image": "posts/2026-12-03-test.jpg",
-  "media_id": "17895146151457641"
- },
- {
-  "date": "2026-12-03",
-  "slot": "1216",
-  "type": "JRE 練習題",
-  "topic": "能力傾向數字推理：連續百分比變化（+25% 再 −20%）",
-  "image": "posts/2026-12-03-1216.jpg",
-  "media_id": "18119019068139918"
- },
- {
-  "date": "2026-12-03",
-  "slot": "1916",
-  "type": "JRE 練習題",
-  "topic": "能力傾向演繹推理：「所有…都要交報告」逆否命題（正確／錯誤／無法判斷）",
-  "image": "posts/2026-12-03-1916.jpg",
-  "media_id": "18139204126739904",
-  "status": "hidden by Henry: aptitude test is CRE content, not JRE"
- },
- {
-  "date": "2026-12-03",
-  "slot": "1916",
-  "type": "JRE 貼士（repost）",
-  "topic": "JRE 中文政策題 4 個失分位（有立場冇理據、漏持份者、建議空泛、頭尾唔一致）",
-  "image": "posts/2026-12-03-2342.jpg",
-  "media_id": "18121856636103499"
- },
- {
-  "date": "2026-12-04",
-  "slot": "1216",
-  "exam": "JRE",
-  "type": "JRE 貼士",
-  "topic": "JRE 英文卷 essay 4 句句式（立場+條件、讓步再轉、點名持份者、可行建議）— 練習題：sugary drinks tax",
-  "image": "posts/2026-12-04-1216.jpg",
-  "media_id": "18112786481365618"
- },
- {
-  "date": "2026-12-04",
-  "slot": "1916",
-  "exam": "JRE",
-  "type": "JRE 貼士＋推廣",
-  "topic": "考前 1 日清單：中文政策題最後衝刺 4 件事（唔追新題、3 個角度、5 分鐘大綱、早瞓執文件）＋計劃 A／B",
-  "image": "posts/2026-12-04-1916.jpg",
-  "media_id": "18038711735669904"
- },
- {
-  "date": "2026-12-05",
-  "slot": "1216",
-  "exam": "JRE",
-  "type": "JRE 考試當日打氣",
-  "topic": "考試當日提醒：出門前（證件、後備筆、預早出門）＋落筆時（睇清題目、先寫大綱、留時間檢查）",
-  "image": "posts/2026-12-05-1216.jpg",
-  "media_id": "18661792438057553"
- },
- {
-  "date": "2026-12-05",
-  "slot": "1916",
-  "exam": "JRE",
-  "type": "JRE 考試當日打氣（考完）",
-  "topic": "考完辛苦晒：考完之後 3 件事（食餐好早啲瞓、唔使急住對答案、記低今日心得）",
-  "image": "posts/2026-12-05-1916.jpg",
-  "media_id": "18137414203682764"
- },
- {
-  "date": "2026-12-06",
-  "slot": "1216",
-  "exam": "CRE",
-  "type": "CRE 練習題",
-  "topic": "Use of English sentence completion：主謂一致（The Director, together with two senior officers, ___ → is）",
-  "image": "posts/2026-12-06-1216.jpg",
-  "media_id": "18129717416314343"
- },
- {
-  "date": "2026-12-06",
-  "slot": "1916",
-  "exam": "CRE",
-  "type": "CRE 練習題",
-  "topic": "能力傾向測試數據分析：表格比較百分比增幅（甲15%、乙20%、丙12.5%、丁18% → 乙組；陷阱：增加數最多嘅丙組）",
-  "image": "posts/2026-12-06-1916.jpg",
-  "media_id": "18146626171613507"
- },
- {
-  "date": "2026-12-07",
-  "slot": "1216",
-  "exam": "CRE",
-  "type": "CRE 練習題",
-  "topic": "能力傾向測試演繹推理：「所有／有啲」三段論（所有政務助理都要輪班＋有啲輪班同事住新界 → 有啲政務助理住新界？答案：無法判斷）",
-  "image": "posts/2026-12-07-1216.jpg",
-  "media_id": "18134318786480182"
- },
- {
-  "date": "2026-12-07",
-  "slot": "1916",
-  "exam": "CRE",
-  "type": "CRE 推廣",
-  "topic": "CRE 4 個部分總覽（Use of English、中文運用、能力傾向測試、基本法及國安法測試）＋計劃 A／B",
-  "image": "posts/2026-12-07-1916.jpg",
-  "media_id": "17999243775049884"
- },
- {
-  "date": "2026-12-08",
-  "slot": "1216",
-  "exam": "CRE",
-  "type": "CRE 練習題",
-  "topic": "中文運用字詞辨識：成語錯別字（再接再勵／走頭無路／迫不及待／一愁莫展 → 答案 C 迫不及待；正寫：再接再厲、走投無路、一籌莫展）",
-  "image": "posts/2026-12-08-1216.jpg",
-  "media_id": "17919851850506715"
- },
- {
-  "date": "2026-12-08",
-  "slot": "1916",
-  "exam": "CRE",
-  "type": "CRE 練習題",
-  "topic": "Use of English error identification：多餘介詞（all members attended and discussed about the proposal → 答案 C；discuss 係及物動詞，同類 emphasise on、mention about）",
-  "image": "posts/2026-12-08-1916.jpg",
-  "media_id": "18062165984649596"
- },
- {
-  "date": "2026-12-09",
-  "slot": "1216",
-  "exam": "CRE",
-  "type": "CRE 練習題",
-  "topic": "基本法及國安法測試：《基本法》第五條「五十年不變」（A30/B50/C60/D100 → B）＋同場必背第一、九、十二條",
-  "image": "posts/2026-12-09-1216.jpg",
-  "media_id": "17926010163461247"
- },
- {
-  "date": "2026-12-09",
-  "slot": "1916",
-  "exam": "CRE",
-  "type": "CRE 練習題",
-  "topic": "能力傾向測試數字推理：加權平均（甲組20人平均70、乙組30人平均80 → 76，答案 B；陷阱：直接除 2 得 75）",
-  "image": "posts/2026-12-09-1916.jpg",
-  "media_id": "18000037328844089"
- },
- {
-  "date": "2026-12-10",
-  "slot": "1216",
-  "exam": "CRE",
-  "type": "CRE 練習題",
-  "topic": "Use of English sentence completion：Since + 現在完成式（Since joining the department in 2020, Ms Chan ___ three major projects → B has led；A led／C was leading／D leads 錯）",
-  "image": "posts/2026-12-10-1216.jpg",
-  "media_id": "18344862553261479"
- },
- {
-  "date": "2026-12-10",
-  "slot": "1916",
-  "exam": "JRE",
-  "type": "JRE 破題",
-  "topic": "中文政策題：政府應否鼓勵長者重投職場（拆關鍵詞「鼓勵」=自願、有條件支持、三方持份者：長者／僱主／年輕在職人士、可行建議：彈性工時／在職培訓／僱主誘因）",
-  "image": "posts/2026-12-10-1916.jpg",
-  "media_id": "18083896607578952"
- },
- {
-  "date": "2026-12-11",
-  "slot": "1216",
-  "exam": "CRE",
-  "type": "CRE 推廣",
-  "topic": "模擬試卷 3 步用法（限時做、分類錯題、針對再練）＋計劃 A／B",
-  "image": "posts/2026-12-11-1216.jpg",
-  "media_id": "17919986439506815"
- },
- {
-  "date": "2026-12-11",
-  "slot": "1916",
-  "exam": "CRE",
-  "type": "CRE 練習題",
-  "topic": "中文運用句子辨析：邊句冇語病（A 經過…使… 缺主語／B 研究和解決問題 ✅／C 大約…左右 重複／D 採納並聽取 語序不當 → 答案 B）",
-  "image": "posts/2026-12-11-1916.jpg",
-  "media_id": "17957056647303843"
- },
- {
-  "date": "2026-12-12",
-  "slot": "1216",
-  "exam": "CRE",
-  "type": "CRE 練習題",
-  "topic": "能力傾向測試數據分析：百分點 vs 百分比（流失率 4%→5%，相對上升 25%，答案 C；陷阱：A 1% 百分點、B 除新數值 20%、D 125%）",
-  "image": "posts/2026-12-12-1216.jpg",
-  "media_id": "17982729978166083"
- },
- {
-  "date": "2026-12-12",
-  "slot": "1916",
-  "exam": "CRE",
-  "type": "CRE 練習題",
-  "topic": "Use of English sentence completion：第三類條件句（If the team ___ about the deadline earlier, they would have finished… → C had known；A knows／B knew 第二類／D would know 錯）",
-  "image": "posts/2026-12-12-1916.jpg",
-  "media_id": "17981107041170250"
- },
- {
-  "date": "2026-12-13",
-  "slot": "1216",
-  "exam": "CRE",
-  "type": "CRE 練習題",
-  "topic": "基本法及國安法測試：《香港國安法》四類罪行（分裂國家／顛覆國家政權／恐怖活動／勾結外國或境外勢力）邊項唔屬於 → C 煽動叛亂罪（由本地法例規管，例如《維護國家安全條例》）",
-  "image": "posts/2026-12-13-1216.jpg",
-  "media_id": "18104643446414826"
- },
- {
-  "date": "2026-12-13",
-  "slot": "1916",
-  "exam": "CRE",
-  "type": "CRE 練習題",
-  "topic": "能力傾向測試數字推理：按比例分配（預算 3:5 分甲乙，乙多 $40,000 → 總數 $160,000，答案 B；陷阱：當 $40,000 係一份得 D $320,000）",
-  "image": "posts/2026-12-13-1916.jpg",
-  "media_id": "18343820863262961"
- },
- {
-  "date": "2026-12-14",
-  "slot": "1216",
-  "exam": "CRE",
-  "type": "CRE 練習題",
-  "topic": "中文運用詞語辨析：截至 vs 截止（①截至十一月底 ②報名於下月十日截止 → 答案 B）；auto-post failed, manually reposted 2026-12-15 00:2x HKT",
-  "image": "posts/2026-12-14-1216.jpg",
-  "media_id": "17969049150238380"
- },
- {
-  "date": "2026-12-14",
-  "slot": "1916",
-  "exam": "JRE",
-  "type": "JRE 破題",
-  "topic": "中文政策題：政府應否試行公務員四天工作周（拆關鍵詞「試行」、持份者：前線公務員／市民／私營僱主、核心矛盾：效率人才 vs 服務時間、落地：部門試點／服務指標／期滿檢討）",
-  "image": "posts/2026-12-14-1916.jpg",
-  "media_id": "18118651684862397"
- },
- {
-  "date": "2026-12-15",
-  "slot": "2016",
-  "exam": "CRE",
-  "type": "CRE 貼士＋推廣",
-  "topic": "CRE 溫習 3 個常見盲點（只操強項→弱項排第一、睇完解釋就算→隔幾日重做錯題、死背答案→講得出錯項點解錯）＋計劃 A／B",
-  "image": "posts/2026-12-15-2016.jpg",
-  "media_id": "17927556699222616",
-  "threads_id": "18103976207542181"
- },
- {
-  "date": "2026-12-16",
-  "slot": "2016",
-  "exam": "CRE",
-  "type": "CRE 練習題",
-  "topic": "Use of English sentence completion：dangling modifier 懸垂修飾語（After reviewing the report, ___ → 答案 D the officer found several errors；A errors 做主語／B there／C it 都搵唔到邊個做 review）",
-  "image": "posts/2026-12-16-2016.jpg",
-  "media_id": "17921347035489110",
-  "threads_id": "18138369637778480"
- },
- {
-  "date": "2026-12-17",
-  "slot": "2016",
-  "exam": "CRE",
-  "type": "CRE 練習題",
-  "topic": "能力傾向測試數據充分題 Data Sufficiency：今年查詢數目（(1) 比去年多 20%；(2) 比去年多 50 宗 → 答案 C 兩項合埋先夠，去年 250、今年 300；陷阱：見冇總數就揀 E）",
-  "image": "posts/2026-12-17-2016.jpg",
-  "media_id": "18107650973389564",
-  "threads_id": "18137367898805580"
- },
- {
-  "date": "2026-12-18",
-  "slot": "2016",
-  "exam": "CRE",
-  "type": "CRE 貼士＋推廣",
-  "topic": "Use of English 閱讀理解 3 種常見錯項（講到太盡 some→all、未知當已知 unclear→will、無中生有 costly；原文：Some staff have welcomed the scheme…）＋計劃 A／B",
-  "image": "posts/2026-12-18-2016.jpg",
-  "media_id": "18103591112557553",
-  "threads_id": "18131704285903747"
- },
- {
-  "date": "2026-12-19",
-  "slot": "2016",
-  "exam": "CRE",
-  "type": "CRE 練習題",
-  "topic": "中文運用句子排序：網上預約系統 5 句（因此／不過／有見及此 → 答案 B ③①⑤②④；陷阱：A 系統未出場就講不熟悉操作、C 因此做開頭、D 有見及此接咗成效）",
-  "image": "posts/2026-12-19-2016.jpg",
-  "media_id": "18109363079200528",
-  "threads_id": "18394228312230991"
- },
- {
-  "date": "2026-12-20",
-  "slot": "2016",
-  "exam": "CRE",
-  "type": "CRE 練習題",
-  "topic": "能力傾向測試數字推理：合作做工／工作速度（甲單獨 12 小時、乙單獨 6 小時，一齊做 → 4 小時，答案 B；陷阱：C 兩個時間攞平均得 9、D 兩個時間相加得 18）",
-  "image": "posts/2026-12-20-2016.jpg",
-  "media_id": "18146159674713508",
-  "threads_id": "17927568750451499"
- },
- {
-  "date": "2026-12-21",
-  "slot": "2016",
-  "exam": "JRE",
-  "type": "JRE 貼士",
-  "topic": "JRE 中文卷論點段 4 步（論點句、解釋、例子、扣題）＋示範一段：政府應否擴大網上辦理公共服務（扣題時照顧長者、保留櫃位）",
-  "image": "posts/2026-12-21-2016.jpg",
-  "media_id": "18130970770908847",
-  "threads_id": "18208008538346478"
- },
- {
-  "date": "2026-12-22",
-  "slot": "2016",
-  "exam": "CRE",
-  "type": "CRE 練習題",
-  "topic": "Use of English error identification：不可數名詞（All applicants must submit the required informations before the deadline → 答案 D；同類 advice／equipment／feedback 唔加 s，用 a piece of／some／much）",
-  "image": "posts/2026-12-22-2016.jpg",
-  "media_id": "18130428934964245",
-  "threads_id": "17922751719519638"
- },
- {
-  "date": "2026-12-23",
-  "slot": "2016",
-  "exam": "CRE",
-  "type": "CRE 貼士＋推廣",
-  "topic": "聖誕 3 日長假 CRE 溫習清單（Day 1 語文兩卷計時做模擬試卷、Day 2 能力傾向錯題寫低陷阱、Day 3 基本法及國安法＋冚住答案重做錯題）＋計劃 A／B",
-  "image": "posts/2026-12-23-2016.jpg",
-  "media_id": "17971689870222709",
-  "threads_id": "18118206116463907"
- },
- {
-  "date": "2026-12-24",
-  "slot": "2016",
-  "exam": "CRE",
-  "type": "CRE 練習題",
-  "topic": "能力傾向測試數字推理：數列題（3，5，9，17，33，？ → 答案 C 65；相差 2,4,8,16 每次 ×2，或每個數 ×2−1；陷阱：A 49 相差停喺 16、D 66 淨係 ×2）＋數列題 3 招（先計相差、再睇倍數、代返驗證）",
-  "image": "posts/2026-12-24-2016.jpg",
-  "media_id": "18182979628444159",
-  "threads_id": "17921302044557249"
- }
+  {
+    "date": "2026-12-03",
+    "slot": "test",
+    "type": "JRE 破題",
+    "topic": "電子道路收費（中文政策題）",
+    "image": "posts/2026-12-03-test.jpg",
+    "media_id": "17895146151457641"
+  },
+  {
+    "date": "2026-12-03",
+    "slot": "1216",
+    "type": "JRE 練習題",
+    "topic": "能力傾向數字推理：連續百分比變化（+25% 再 −20%）",
+    "image": "posts/2026-12-03-1216.jpg",
+    "media_id": "18119019068139918"
+  },
+  {
+    "date": "2026-12-03",
+    "slot": "1916",
+    "type": "JRE 練習題",
+    "topic": "能力傾向演繹推理：「所有…都要交報告」逆否命題（正確／錯誤／無法判斷）",
+    "image": "posts/2026-12-03-1916.jpg",
+    "media_id": "18139204126739904",
+    "status": "hidden by Henry: aptitude test is CRE content, not JRE"
+  },
+  {
+    "date": "2026-12-03",
+    "slot": "1916",
+    "type": "JRE 貼士（repost）",
+    "topic": "JRE 中文政策題 4 個失分位（有立場冇理據、漏持份者、建議空泛、頭尾唔一致）",
+    "image": "posts/2026-12-03-2342.jpg",
+    "media_id": "18121856636103499"
+  },
+  {
+    "date": "2026-12-04",
+    "slot": "1216",
+    "exam": "JRE",
+    "type": "JRE 貼士",
+    "topic": "JRE 英文卷 essay 4 句句式（立場+條件、讓步再轉、點名持份者、可行建議）— 練習題：sugary drinks tax",
+    "image": "posts/2026-12-04-1216.jpg",
+    "media_id": "18112786481365618"
+  },
+  {
+    "date": "2026-12-04",
+    "slot": "1916",
+    "exam": "JRE",
+    "type": "JRE 貼士＋推廣",
+    "topic": "考前 1 日清單：中文政策題最後衝刺 4 件事（唔追新題、3 個角度、5 分鐘大綱、早瞓執文件）＋計劃 A／B",
+    "image": "posts/2026-12-04-1916.jpg",
+    "media_id": "18038711735669904"
+  },
+  {
+    "date": "2026-12-05",
+    "slot": "1216",
+    "exam": "JRE",
+    "type": "JRE 考試當日打氣",
+    "topic": "考試當日提醒：出門前（證件、後備筆、預早出門）＋落筆時（睇清題目、先寫大綱、留時間檢查）",
+    "image": "posts/2026-12-05-1216.jpg",
+    "media_id": "18661792438057553"
+  },
+  {
+    "date": "2026-12-05",
+    "slot": "1916",
+    "exam": "JRE",
+    "type": "JRE 考試當日打氣（考完）",
+    "topic": "考完辛苦晒：考完之後 3 件事（食餐好早啲瞓、唔使急住對答案、記低今日心得）",
+    "image": "posts/2026-12-05-1916.jpg",
+    "media_id": "18137414203682764"
+  },
+  {
+    "date": "2026-12-06",
+    "slot": "1216",
+    "exam": "CRE",
+    "type": "CRE 練習題",
+    "topic": "Use of English sentence completion：主謂一致（The Director, together with two senior officers, ___ → is）",
+    "image": "posts/2026-12-06-1216.jpg",
+    "media_id": "18129717416314343"
+  },
+  {
+    "date": "2026-12-06",
+    "slot": "1916",
+    "exam": "CRE",
+    "type": "CRE 練習題",
+    "topic": "能力傾向測試數據分析：表格比較百分比增幅（甲15%、乙20%、丙12.5%、丁18% → 乙組；陷阱：增加數最多嘅丙組）",
+    "image": "posts/2026-12-06-1916.jpg",
+    "media_id": "18146626171613507"
+  },
+  {
+    "date": "2026-12-07",
+    "slot": "1216",
+    "exam": "CRE",
+    "type": "CRE 練習題",
+    "topic": "能力傾向測試演繹推理：「所有／有啲」三段論（所有政務助理都要輪班＋有啲輪班同事住新界 → 有啲政務助理住新界？答案：無法判斷）",
+    "image": "posts/2026-12-07-1216.jpg",
+    "media_id": "18134318786480182"
+  },
+  {
+    "date": "2026-12-07",
+    "slot": "1916",
+    "exam": "CRE",
+    "type": "CRE 推廣",
+    "topic": "CRE 4 個部分總覽（Use of English、中文運用、能力傾向測試、基本法及國安法測試）＋計劃 A／B",
+    "image": "posts/2026-12-07-1916.jpg",
+    "media_id": "17999243775049884"
+  },
+  {
+    "date": "2026-12-08",
+    "slot": "1216",
+    "exam": "CRE",
+    "type": "CRE 練習題",
+    "topic": "中文運用字詞辨識：成語錯別字（再接再勵／走頭無路／迫不及待／一愁莫展 → 答案 C 迫不及待；正寫：再接再厲、走投無路、一籌莫展）",
+    "image": "posts/2026-12-08-1216.jpg",
+    "media_id": "17919851850506715"
+  },
+  {
+    "date": "2026-12-08",
+    "slot": "1916",
+    "exam": "CRE",
+    "type": "CRE 練習題",
+    "topic": "Use of English error identification：多餘介詞（all members attended and discussed about the proposal → 答案 C；discuss 係及物動詞，同類 emphasise on、mention about）",
+    "image": "posts/2026-12-08-1916.jpg",
+    "media_id": "18062165984649596"
+  },
+  {
+    "date": "2026-12-09",
+    "slot": "1216",
+    "exam": "CRE",
+    "type": "CRE 練習題",
+    "topic": "基本法及國安法測試：《基本法》第五條「五十年不變」（A30/B50/C60/D100 → B）＋同場必背第一、九、十二條",
+    "image": "posts/2026-12-09-1216.jpg",
+    "media_id": "17926010163461247"
+  },
+  {
+    "date": "2026-12-09",
+    "slot": "1916",
+    "exam": "CRE",
+    "type": "CRE 練習題",
+    "topic": "能力傾向測試數字推理：加權平均（甲組20人平均70、乙組30人平均80 → 76，答案 B；陷阱：直接除 2 得 75）",
+    "image": "posts/2026-12-09-1916.jpg",
+    "media_id": "18000037328844089"
+  },
+  {
+    "date": "2026-12-10",
+    "slot": "1216",
+    "exam": "CRE",
+    "type": "CRE 練習題",
+    "topic": "Use of English sentence completion：Since + 現在完成式（Since joining the department in 2020, Ms Chan ___ three major projects → B has led；A led／C was leading／D leads 錯）",
+    "image": "posts/2026-12-10-1216.jpg",
+    "media_id": "18344862553261479"
+  },
+  {
+    "date": "2026-12-10",
+    "slot": "1916",
+    "exam": "JRE",
+    "type": "JRE 破題",
+    "topic": "中文政策題：政府應否鼓勵長者重投職場（拆關鍵詞「鼓勵」=自願、有條件支持、三方持份者：長者／僱主／年輕在職人士、可行建議：彈性工時／在職培訓／僱主誘因）",
+    "image": "posts/2026-12-10-1916.jpg",
+    "media_id": "18083896607578952"
+  },
+  {
+    "date": "2026-12-11",
+    "slot": "1216",
+    "exam": "CRE",
+    "type": "CRE 推廣",
+    "topic": "模擬試卷 3 步用法（限時做、分類錯題、針對再練）＋計劃 A／B",
+    "image": "posts/2026-12-11-1216.jpg",
+    "media_id": "17919986439506815"
+  },
+  {
+    "date": "2026-12-11",
+    "slot": "1916",
+    "exam": "CRE",
+    "type": "CRE 練習題",
+    "topic": "中文運用句子辨析：邊句冇語病（A 經過…使… 缺主語／B 研究和解決問題 ✅／C 大約…左右 重複／D 採納並聽取 語序不當 → 答案 B）",
+    "image": "posts/2026-12-11-1916.jpg",
+    "media_id": "17957056647303843"
+  },
+  {
+    "date": "2026-12-12",
+    "slot": "1216",
+    "exam": "CRE",
+    "type": "CRE 練習題",
+    "topic": "能力傾向測試數據分析：百分點 vs 百分比（流失率 4%→5%，相對上升 25%，答案 C；陷阱：A 1% 百分點、B 除新數值 20%、D 125%）",
+    "image": "posts/2026-12-12-1216.jpg",
+    "media_id": "17982729978166083"
+  },
+  {
+    "date": "2026-12-12",
+    "slot": "1916",
+    "exam": "CRE",
+    "type": "CRE 練習題",
+    "topic": "Use of English sentence completion：第三類條件句（If the team ___ about the deadline earlier, they would have finished… → C had known；A knows／B knew 第二類／D would know 錯）",
+    "image": "posts/2026-12-12-1916.jpg",
+    "media_id": "17981107041170250"
+  },
+  {
+    "date": "2026-12-13",
+    "slot": "1216",
+    "exam": "CRE",
+    "type": "CRE 練習題",
+    "topic": "基本法及國安法測試：《香港國安法》四類罪行（分裂國家／顛覆國家政權／恐怖活動／勾結外國或境外勢力）邊項唔屬於 → C 煽動叛亂罪（由本地法例規管，例如《維護國家安全條例》）",
+    "image": "posts/2026-12-13-1216.jpg",
+    "media_id": "18104643446414826"
+  },
+  {
+    "date": "2026-12-13",
+    "slot": "1916",
+    "exam": "CRE",
+    "type": "CRE 練習題",
+    "topic": "能力傾向測試數字推理：按比例分配（預算 3:5 分甲乙，乙多 $40,000 → 總數 $160,000，答案 B；陷阱：當 $40,000 係一份得 D $320,000）",
+    "image": "posts/2026-12-13-1916.jpg",
+    "media_id": "18343820863262961"
+  },
+  {
+    "date": "2026-12-14",
+    "slot": "1216",
+    "exam": "CRE",
+    "type": "CRE 練習題",
+    "topic": "中文運用詞語辨析：截至 vs 截止（①截至十一月底 ②報名於下月十日截止 → 答案 B）；auto-post failed, manually reposted 2026-12-15 00:2x HKT",
+    "image": "posts/2026-12-14-1216.jpg",
+    "media_id": "17969049150238380"
+  },
+  {
+    "date": "2026-12-14",
+    "slot": "1916",
+    "exam": "JRE",
+    "type": "JRE 破題",
+    "topic": "中文政策題：政府應否試行公務員四天工作周（拆關鍵詞「試行」、持份者：前線公務員／市民／私營僱主、核心矛盾：效率人才 vs 服務時間、落地：部門試點／服務指標／期滿檢討）",
+    "image": "posts/2026-12-14-1916.jpg",
+    "media_id": "18118651684862397"
+  },
+  {
+    "date": "2026-12-15",
+    "slot": "2016",
+    "exam": "CRE",
+    "type": "CRE 貼士＋推廣",
+    "topic": "CRE 溫習 3 個常見盲點（只操強項→弱項排第一、睇完解釋就算→隔幾日重做錯題、死背答案→講得出錯項點解錯）＋計劃 A／B",
+    "image": "posts/2026-12-15-2016.jpg",
+    "media_id": "17927556699222616",
+    "threads_id": "18103976207542181"
+  },
+  {
+    "date": "2026-12-16",
+    "slot": "2016",
+    "exam": "CRE",
+    "type": "CRE 練習題",
+    "topic": "Use of English sentence completion：dangling modifier 懸垂修飾語（After reviewing the report, ___ → 答案 D the officer found several errors；A errors 做主語／B there／C it 都搵唔到邊個做 review）",
+    "image": "posts/2026-12-16-2016.jpg",
+    "media_id": "17921347035489110",
+    "threads_id": "18138369637778480"
+  },
+  {
+    "date": "2026-12-17",
+    "slot": "2016",
+    "exam": "CRE",
+    "type": "CRE 練習題",
+    "topic": "能力傾向測試數據充分題 Data Sufficiency：今年查詢數目（(1) 比去年多 20%；(2) 比去年多 50 宗 → 答案 C 兩項合埋先夠，去年 250、今年 300；陷阱：見冇總數就揀 E）",
+    "image": "posts/2026-12-17-2016.jpg",
+    "media_id": "18107650973389564",
+    "threads_id": "18137367898805580"
+  },
+  {
+    "date": "2026-12-18",
+    "slot": "2016",
+    "exam": "CRE",
+    "type": "CRE 貼士＋推廣",
+    "topic": "Use of English 閱讀理解 3 種常見錯項（講到太盡 some→all、未知當已知 unclear→will、無中生有 costly；原文：Some staff have welcomed the scheme…）＋計劃 A／B",
+    "image": "posts/2026-12-18-2016.jpg",
+    "media_id": "18103591112557553",
+    "threads_id": "18131704285903747"
+  },
+  {
+    "date": "2026-12-19",
+    "slot": "2016",
+    "exam": "CRE",
+    "type": "CRE 練習題",
+    "topic": "中文運用句子排序：網上預約系統 5 句（因此／不過／有見及此 → 答案 B ③①⑤②④；陷阱：A 系統未出場就講不熟悉操作、C 因此做開頭、D 有見及此接咗成效）",
+    "image": "posts/2026-12-19-2016.jpg",
+    "media_id": "18109363079200528",
+    "threads_id": "18394228312230991"
+  },
+  {
+    "date": "2026-12-20",
+    "slot": "2016",
+    "exam": "CRE",
+    "type": "CRE 練習題",
+    "topic": "能力傾向測試數字推理：合作做工／工作速度（甲單獨 12 小時、乙單獨 6 小時，一齊做 → 4 小時，答案 B；陷阱：C 兩個時間攞平均得 9、D 兩個時間相加得 18）",
+    "image": "posts/2026-12-20-2016.jpg",
+    "media_id": "18146159674713508",
+    "threads_id": "17927568750451499"
+  },
+  {
+    "date": "2026-12-21",
+    "slot": "2016",
+    "exam": "JRE",
+    "type": "JRE 貼士",
+    "topic": "JRE 中文卷論點段 4 步（論點句、解釋、例子、扣題）＋示範一段：政府應否擴大網上辦理公共服務（扣題時照顧長者、保留櫃位）",
+    "image": "posts/2026-12-21-2016.jpg",
+    "media_id": "18130970770908847",
+    "threads_id": "18208008538346478"
+  },
+  {
+    "date": "2026-12-22",
+    "slot": "2016",
+    "exam": "CRE",
+    "type": "CRE 練習題",
+    "topic": "Use of English error identification：不可數名詞（All applicants must submit the required informations before the deadline → 答案 D；同類 advice／equipment／feedback 唔加 s，用 a piece of／some／much）",
+    "image": "posts/2026-12-22-2016.jpg",
+    "media_id": "18130428934964245",
+    "threads_id": "17922751719519638"
+  },
+  {
+    "date": "2026-12-23",
+    "slot": "2016",
+    "exam": "CRE",
+    "type": "CRE 貼士＋推廣",
+    "topic": "聖誕 3 日長假 CRE 溫習清單（Day 1 語文兩卷計時做模擬試卷、Day 2 能力傾向錯題寫低陷阱、Day 3 基本法及國安法＋冚住答案重做錯題）＋計劃 A／B",
+    "image": "posts/2026-12-23-2016.jpg",
+    "media_id": "17971689870222709",
+    "threads_id": "18118206116463907"
+  },
+  {
+    "date": "2026-12-24",
+    "slot": "2016",
+    "exam": "CRE",
+    "type": "CRE 練習題",
+    "topic": "能力傾向測試數字推理：數列題（3，5，9，17，33，？ → 答案 C 65；相差 2,4,8,16 每次 ×2，或每個數 ×2−1；陷阱：A 49 相差停喺 16、D 66 淨係 ×2）＋數列題 3 招（先計相差、再睇倍數、代返驗證）",
+    "image": "posts/2026-12-24-2016.jpg",
+    "media_id": "18182979628444159",
+    "threads_id": "17921302044557249"
+  },
+  {
+    "date": "2026-12-25",
+    "slot": "2016",
+    "exam": "CRE",
+    "type": "CRE 練習題",
+    "topic": "基本法及國安法測試：《基本法》第四十六條行政長官任期（A 4年連任一次／B 5年連任一次／C 5年不得連任／D 5年連任兩次 → 答案 B；陷阱：A 撈埋立法會每屆 4 年）＋同場必背第四十四條（年滿 40 周歲）、第六十九條（立法會每屆 4 年，第一屆 2 年）",
+    "image": "posts/2026-12-25-2016.jpg",
+    "media_id": "18123042668467727",
+    "threads_id": "18118521185624833"
+  }
 ]
